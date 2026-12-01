@@ -1,6 +1,6 @@
 # Hey, I'm Kyrus (@zsuryk) 👋
 
-I learn by building, breaking, and shipping. I'm a CS undergraduate at PolyU Hong Kong, graduating 2029, and I'm looking for a SWE internship starting summer 2026.
+I like building software, breaking it (on purpose), self-hosting, and challenging myself with contests. I'm a CS undergrad at PolyU Hong Kong (graduating 2029), looking for a SWE internship starting Summer 2027.
 
 ## What I'm into
 
@@ -11,4 +11,4 @@ I learn by building, breaking, and shipping. I'm a CS undergraduate at PolyU Hon
 
 ## Currently
 
-Preparing for the ICPC regional contest. 🔥
+- Grinding for ICPC regionals 🔥
